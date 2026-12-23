@@ -14,7 +14,7 @@ A beam splitter sends light down two arms. Each beam reflects off a mirror, come
 
 For two beams of intensity $I_1$ and $I_2$ with path difference $\Delta$:
 
-$$I = I_1 + I_2 + 2\sqrt{I_1 I_2}\,\cos\left(\frac{2\pi}{\lambda}\Delta\right)$$
+$$I = I_1 + I_2 + 2\sqrt{I_1 I_2} \cos\left(\frac{2\pi}{\lambda}\Delta\right)$$
 
 At a point $(x, y)$ on a screen at distance $L$, with mirror separation $d$ and mirror M2 tilted by $\alpha$:
 
