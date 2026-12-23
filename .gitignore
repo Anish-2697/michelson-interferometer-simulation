@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Files the notebook writes next to itself (README copies live in images/)
+/*.gif
+/*.png
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
